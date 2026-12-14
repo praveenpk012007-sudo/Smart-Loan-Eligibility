@@ -1,0 +1,6 @@
+{
+  "name": "Smart Loan Checker",
+  "description": "Offline Smart Loan Eligibility & Repayment Safety Checker with Stress Testing, Safer Options, and Loan Comparison.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
